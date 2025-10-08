@@ -1,0 +1,11 @@
+
+
+
+.ParentSildercontainer{
+    margin-top: 60pxpx;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: auto;
+    margin-bottom: 100px;
+}

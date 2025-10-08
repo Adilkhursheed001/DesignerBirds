@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css?family=Mukta:700');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap');
+
+img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover; /* or 'contain' if you want the image to fit inside its container */
+  }
+
+
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 10px;
+    width: 100%;
+    overflow: auto;
+    margin-bottom: 10px;
+  }
+  
+  .grid-item {
+     /* Fixed width */
+     /* Fixed height */
+    overflow: hidden; /* Hide any overflow */
+    background-color: rgba(0, 0, 0, 0);
+    position: relative;
+    z-index: 0; 
+  }
+  
+  .grid-item img {
+    width: 100%;  /* Make image take the full width of its container */
+    height: 400px; /* Maintain aspect ratio */
+    object-fit: cover; /* Crop images to fit the container size */
+     /* Optional: for rounded corners */
+     transition: transform 0.5s ease;
+     z-index: 2;
+     display: block;
+  }
+  
+  .grid-item span{
+    font-size: 25px;
+  }
+  
+  
+  
+  .grid-item::before {
+    content: ""; /* Required for pseudo-elements */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    transform:  scale(0);
+    background-color: rgba(0, 0, 0, 0); /* Initially transparent */
+    transition: transform 0.3s ease, background-color 1s ease; /* Smooth overlay transition */
+    z-index: 1; /* Ensure the overlay is above the image */
+  }
+  
+  .grid-item:hover img {
+    
+    transform: rotate(-4deg) scale(1.1);
+    z-index: 2; /* Bring the image above the overlay */
+  }
+  
+  .grid-item:hover::before {
+    transform: scale(1);
+    background-color: rgba(0, 0, 0, 0.8);
+     /* Dark overlay with 50% opacity */
+  
+  }
+  
+  .grid-item .overlay-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    /* background: rgba(0, 0, 0, 0.6);  */
+    color: white;
+    top: 50%;
+    text-align: center;
+    padding: 10px;
+    font-size: 17px;
+    transition: opacity 0.5s ease;
+    opacity: 0; /* Hidden by default */
+    z-index: 30;
+  }
+  
+  .grid-item:hover .overlay-text {
+    opacity: 1; /* Show overlay on hover */
+  }
+  
+  .grid-item:hover img {
+    transform: scale(1.1); /* Slight zoom on hover */
+  }
+
+  /* Responsive Styles */
+
+/* For Small Screens (Smartphones) */
+@media (max-width: 480px) {
+    .grid-container {
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Reduce column width */
+    }
+  
+    .grid-item img {
+      height: 200px; /* Adjust image height */
+    }
+  
+    .grid-item span {
+      font-size: 18px; /* Reduce text size */
+    }
+  
+    .grid-item .overlay-text {
+      font-size: 14px; /* Smaller overlay text */
+    }
+  }
+  
+  /* For Tablets */
+  @media (max-width: 768px) {
+    .grid-container {
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Medium column width */
+    }
+  
+    .grid-item img {
+      height: 250px; /* Medium image height */
+    }
+  
+    .grid-item span {
+      font-size: 20px; /* Medium text size */
+    }
+  
+    .grid-item .overlay-text {
+      font-size: 16px; /* Adjust overlay text size */
+    }
+  }
+  
+  /* For Larger Devices (Laptops/Desktops) */
+  @media (min-width: 1024px) {
+    .grid-container {
+      grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); /* Restore original size */
+    }
+  
+    .grid-item img {
+      height: 400px; /* Restore original height */
+    }
+  }

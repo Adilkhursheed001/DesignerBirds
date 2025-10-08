@@ -1,0 +1,199 @@
+.footer-new-wrapper{
+    background-color: black;
+    width: 100%;
+    height: auto;
+    padding-top: 25px;
+    display: flex;
+    position: relative;
+
+    
+}
+
+.footer-new-text{
+    font-family: "Barlow Condensed", sans-serif;
+      font-style: normal;
+      color: whitesmoke;
+      margin-left: 5%;
+      height: auto;
+      width: 100%;
+      white-space: nowrap;
+      margin-bottom: 20px;
+      /* Prevent element from growing indefinitely */
+     
+      /* Add ellipsis if content is too long */
+  }
+
+  .footer-new-text h1{
+    line-height: 1.2; 
+    color: whitesmoke !important;
+    text-shadow: none;
+    font-size: 35px;
+    width: 100%;
+    height: auto;
+    margin-left: 0%;
+   }
+
+   .footer-new-copyright{
+    margin-top: 50px;
+   }
+
+   .footer-new-about h5{
+    margin-top: 25px;
+    padding-bottom: 50px;
+    font-size: 14px;
+   }
+
+   .footer-new-wrappper .new-social-font {
+    font-size: 22px; /* Adjust the size of the icon */
+    color: white; /* Instagram brand color */
+    display: flex; /* Use flexbox to align icons horizontally */
+    gap: 20px; /* Adds a consistent gap between icons */
+  }
+  a {
+    color: white; /* Set your preferred color */
+     /* Remove underline */
+  }
+    
+  .new-social-link{
+    margin-top: 10px;
+  }
+
+  .new-social-font{
+    display: flex;
+    gap: 20px;
+    font-size: 22px;
+  }
+  
+  .footer-new-wrappper .new-social-font i{
+    cursor: pointer; 
+  }
+
+  .contact{
+    display: grid;
+    margin-top: 65px;
+    grid-template-columns: 1fr 1fr 1fr;;
+    gap: 50px;
+    width: 100%;
+    height: auto;
+    font-size: 14px;
+    
+  }
+
+  .contact .office{
+    
+    flex-direction: column;
+  }
+ 
+  span{
+    font-size: 17px;
+  }
+  .footer-right-portion{
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    left: 840px;
+    margin-right: 50px;
+    position: sticky;
+    
+  }
+  
+  
+  .footer-whatsApp-icon{
+    margin-top: 37px;
+    min-width: 200px;
+    height: 50px;
+    right: 5%;
+    background-color: white;
+    position: sticky ;
+     
+  }
+
+
+  /* Responsive Design */
+
+
+ @media(max-width: 1280px) {
+  .footer-right-portion{
+    position: absolute;
+    left: 5% !important;
+    top:300px !important;
+  }
+  .footer-new-wrapper .footer-whatsApp-icon{
+    margin-top: 50px;
+  }
+  .footer-new-wrapper{
+    height: 600px;
+  } 
+} 
+
+/* @media(min-width: 976px) and (max-width: 1201px) {
+  .footer-right-portion{
+     margin-left: -100px;
+  }
+   
+  .contact{
+    grid-template-columns: 1fr 1fr;
+    padding-bottom: 50px;
+  }
+  .dubai{
+    margin-top: 20px;
+  }
+  
+}
+
+@media (min-width: 758px) and (max-width: 976px) {
+  
+  .footer-right-portion{
+    margin-left: -100px;
+ }
+  
+ .contact{
+  grid-template-columns: 1fr;
+  padding-bottom: 50px;
+}
+.dubai{
+  margin-top: 20px;
+}
+.muscat{
+  margin-top: 20px;
+}
+  
+} */
+
+
+/* For Mobile Screens */
+/* @media (max-width: 758px) {
+  .footer-new-wrapper {
+      flex-direction: column;
+  }
+
+  .footer-new-text h1 {
+      font-size: 1.5rem;
+  }
+
+  .footer-new-about h5, .office {
+      font-size: 0.8rem;
+  }
+
+  .new-social-font a {
+      font-size: 1.3rem;
+  }
+
+  .contact{
+    grid-template-columns: 1fr;
+    padding-bottom: 50px;
+  }
+ 
+  .footer-right-portion{
+    margin-left: -120px;
+ }
+ .dubai{
+  margin-top: 20px;
+}
+.muscat{
+  margin-top: 20px;
+}
+  
+
+
+} */

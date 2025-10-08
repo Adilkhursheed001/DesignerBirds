@@ -1,0 +1,23 @@
+.logodesign-container{
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    width: 100%;
+    margin-left: 5%;
+}
+
+.logodesign-projects{
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+.logodesign-projects h3{
+    margin-top: 0px;
+}
+.logodesign-projects h3:hover{
+    text-decoration: underline;
+}
+.logodesign-projects:hover{
+    cursor: pointer;
+}
+

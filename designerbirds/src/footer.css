@@ -1,0 +1,145 @@
+.footer-wrappper{
+    background-color: black;
+    width: 100%;
+    height: auto;
+    padding-top: 100px;
+   }
+   
+   .footer-text{
+     font-family: "Barlow Condensed", sans-serif;
+       font-style: normal;
+       color: whitesmoke;
+       margin-left: 12%;
+   }
+
+   .footer-text h1{
+    line-height: 1.2; 
+    color: whitesmoke !important;
+    margin-left: 0%;
+    text-shadow: none;
+  
+     
+   }
+
+   .footer-text h2{
+     font-size: 30px;
+     line-height: 1.42857;
+   }
+   .footer-text h3{
+     font-size: 16px;
+   }
+   
+   .footer-contact{
+     display: flex;
+     margin-left: 12%;
+     margin-top: 6%;
+     color: whitesmoke;
+     gap: 70px;
+   }
+   
+   .footer-wrappper .social-font {
+     font-size: 22px; /* Adjust the size of the icon */
+     color: white; /* Instagram brand color */
+     display: flex; /* Use flexbox to align icons horizontally */
+     gap: 20px; /* Adds a consistent gap between icons */
+   }
+   a {
+     color: white; /* Set your preferred color */
+      /* Remove underline */
+   }
+   
+   .footer-wrappper .social-font i{
+     cursor: pointer;
+   }
+
+
+   .footer-copyright{
+    margin-top: 5%;
+      margin-left: 12%;
+      color: whitesmoke;
+      padding-bottom: 5%;
+   }
+   .sitemap{
+    margin-left: 5%;
+   }
+
+   .sitemap:hover{
+     cursor: pointer;
+   }
+   
+  /* Responsive Design */
+@media (max-width: 1024px) { /* Tablet */
+  .footer-contact {
+      flex-direction: column; /* Stack vertically */
+      gap: 40px;
+      margin-left: 12%; /* Keep left alignment */
+  }
+
+  .footer-contact div {
+      text-align: left; /* Align all content to the left */
+  }
+
+  .footer-text {
+      margin-left: 12%; /* Ensure left alignment */
+  }
+
+  .footer-text h1 {
+      font-size: 28px;
+  }
+
+  .footer-text h2 {
+      font-size: 24px;
+  }
+
+  .footer-text h3 {
+      font-size: 14px;
+  }
+
+  .footer-copyright {
+      text-align: left; /* Left-aligned for all resolutions */
+  }
+}
+
+@media (max-width: 768px) { /* Mobile */
+  .footer-contact {
+      flex-direction: column; /* Stack vertically */
+      gap: 20px;
+      margin-left: 8%; /* Left alignment */
+  }
+
+  .footer-contact div {
+      text-align: left; /* Ensure left alignment */
+  }
+
+  .footer-text {
+      margin-left: 8%;
+      text-align: left; /* Always align left */
+  }
+
+  .footer-text h1 {
+      font-size: 22px;
+  }
+
+  .footer-text h2 {
+      font-size: 18px;
+  }
+
+  .footer-text h3 {
+      font-size: 14px;
+  }
+
+  .footer-copyright {
+      margin-left: 8%;
+      font-size: 12px;
+      text-align: left;
+  }
+
+  .sitemap {
+      margin-left: 12%;
+      text-align: left;
+  }
+
+  .footer-wrappper .social-font {
+      justify-content: flex-start; /* Align social icons to the left */
+  }
+}

@@ -1,0 +1,30 @@
+.stationarydesign-container{
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    width: 100%;
+    margin-left: 5%;
+    margin-top: 4%;
+}
+
+
+.stationary-projects{
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.stationary-projects h3{
+    margin-top: 0px;
+}
+
+.stationary-projects h3:hover{
+    text-decoration: underline;
+}
+
+.stationary-projects:hover{
+    cursor: pointer;
+}
+
+
+

@@ -1,0 +1,90 @@
+/* Base Styles */
+.video-container {
+  position: relative;
+  width: 100%;
+  margin: auto;
+  height: 700px; /* Default height for large screens */
+}
+
+.video-frame {
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  transition: opacity 0.3s ease-in-out; /* Smooth fade effect */
+  object-fit: cover; /* Ensures video scales properly */
+}
+
+.video-frame.fade {
+  opacity: 0; /* Fade out effect */
+}
+
+.services-list {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  display: flex;
+  gap: 35px;
+  flex-wrap: wrap; /* Allow wrapping for smaller screens */
+}
+
+.service-item {
+  color: white;
+  font-size: 21px;
+  margin-bottom: 30px;
+  cursor: pointer;
+  transition: color 0.3s ease-in-out;
+}
+
+.service-item:hover {
+  color: yellow;
+}
+
+.special-margin {
+  margin-left: 70px; /* Adjust the value as needed */
+}
+
+/* Responsive Styles */
+
+/* Medium Screens (Tablets, Landscape Phones) */
+@media (max-width: 768px) {
+  .video-container {
+    height: 500px; /* Reduce video height for medium screens */
+  }
+
+  .services-list {
+    bottom: 15px; /* Adjust position of service list */
+    left: 15px;
+    gap: 20px; /* Reduce gap between items */
+  }
+
+  .service-item {
+    font-size: 18px; /* Smaller font size */
+  }
+
+  .special-margin {
+    margin-left: 50px; /* Reduce margin */
+  }
+}
+
+/* Small Screens (Portrait Phones) */
+@media (max-width: 480px) {
+  .video-container {
+    height: 300px; /* Further reduce height for smaller screens */
+  }
+
+  .services-list {
+    flex-direction: column; /* Stack items vertically */
+    align-items: flex-start; /* Align items to the left */
+    bottom: 10px;
+    left: 10px;
+    gap: 15px; /* Further reduce gap */
+  }
+
+  .service-item {
+    font-size: 16px; /* Even smaller font size for compact view */
+  }
+
+  .special-margin {
+    margin-left: 20px; /* Minimized margin for small screens */
+  }
+}
